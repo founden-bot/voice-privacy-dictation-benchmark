@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "2026-2027 Free Transcription Tools and Online Dictation Sites Benchmark (16 Tools)",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/free-transcription-tools",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "tool": "Yap Free Audio-to-Text & Online Dictation",
+      "category": "Browser (On-Device Whisper)",
+      "free_limit": "Unlimited files, no account required",
+      "account_required": "No",
+      "audio_destination": "On-device (stays in your browser)",
+      "export_formats": "TXT, copy text",
+      "platforms": "Web (Chrome, Edge, Safari, Firefox) + Desktop/Mobile apps",
+      "url": "https://yapapp.cc/free-transcription-tools"
+    },
+    {
+      "tool": "Riverside",
+      "category": "free transcription tool",
+      "free_limit": "No cap on files",
+      "account_required": "No",
+      "audio_destination": "Cloud upload",
+      "export_formats": "TXT, SRT",
+      "platforms": "Web",
+      "url": "https://riverside.com/transcription"
+    },
+    {
+      "tool": "Buzz",
+      "category": "open-source app",
+      "free_limit": "No cap (open source, MIT license)",
+      "account_required": "No",
+      "audio_destination": "On-device",
+      "export_formats": "TXT, SRT, VTT",
+      "platforms": "Windows, Mac, Linux",
+      "url": "https://github.com/chidiwilliams/buzz"
+    },
+    {
+      "tool": "MacWhisper",
+      "category": "free version",
+      "free_limit": "Free version with no stated cap",
+      "account_required": "Not stated",
+      "audio_destination": "On-device",
+      "export_formats": "Not stated",
+      "platforms": "Mac",
+      "url": "https://macwhisper.com/"
+    },
+    {
+      "tool": "TurboScribe",
+      "category": "Free plan",
+      "free_limit": "3 files a day, up to 30 minutes each",
+      "account_required": "Not stated",
+      "audio_destination": "Cloud upload",
+      "export_formats": "Not stated",
+      "platforms": "Web",
+      "url": "https://turboscribe.ai/pricing"
+    },
+    {
+      "tool": "Otter.ai",
+      "category": "Basic (free) plan",
+      "free_limit": "3 file imports for life, 30 minutes per conversation",
+      "account_required": "Yes",
+      "audio_destination": "Cloud upload",
+      "export_formats": "MP3, TXT",
+      "platforms": "Web, iPhone, Android",
+      "url": "https://otter.ai/pricing"
+    },
+    {
+      "tool": "Notta",
+      "category": "Free plan",
+      "free_limit": "120 minutes a month, 3 minutes per conversation",
+      "account_required": "Yes",
+      "audio_destination": "Cloud upload",
+      "export_formats": "Not stated",
+      "platforms": "Web, iPhone, Android",
+      "url": "https://www.notta.ai/en/pricing"
+    },
+    {
+      "tool": "Descript",
+      "category": "Free plan",
+      "free_limit": "60 minutes of media a month",
+      "account_required": "Yes",
+      "audio_destination": "Not stated",
+      "export_formats": "Not stated",
+      "platforms": "Mac, Windows, Web",
+      "url": "https://www.descript.com/pricing"
+    },
+    {
+      "tool": "ScreenApp",
+      "category": "Free plan",
+      "free_limit": "2 transcriptions, up to 45 minutes each",
+      "account_required": "Not stated",
+      "audio_destination": "Cloud upload",
+      "export_formats": "Not stated",
+      "platforms": "Web",
+      "url": "https://screenapp.io/"
+    },
+    {
+      "tool": "HappyScribe",
+      "category": "Free plan",
+      "free_limit": "10 minutes, files up to 45 minutes",
+      "account_required": "Yes",
+      "audio_destination": "Cloud upload",
+      "export_formats": "Not stated",
+      "platforms": "Web",
+      "url": "https://www.happyscribe.com/pricing"
+    },
+    {
+      "tool": "Restream",
+      "category": "free transcription",
+      "free_limit": "1 file",
+      "account_required": "Not stated",
+      "audio_destination": "Cloud upload",
+      "export_formats": "TXT",
+      "platforms": "Web",
+      "url": "https://support.restream.io/en/articles/9305948-transcribe-your-audio-and-video-files"
+    },
+    {
+      "tool": "VEED",
+      "category": "audio to text",
+      "free_limit": "Short clips; the text is shown, not downloaded",
+      "account_required": "Not stated",
+      "audio_destination": "Cloud upload",
+      "export_formats": "None on the free plan",
+      "platforms": "Web",
+      "url": "https://www.veed.io/tools/audio-to-text"
+    },
+    {
+      "tool": "Google Docs voice typing",
+      "category": "Free online dictation site",
+      "free_limit": "Browser Web Speech API session",
+      "account_required": "A Google account (it types into a Google Doc)",
+      "audio_destination": "Delegated (Your browser’s speech service)",
+      "export_formats": "Copy / Doc",
+      "platforms": "Chrome, Edge, Safari",
+      "url": "https://support.google.com/docs/answer/4492226"
+    },
+    {
+      "tool": "Speechnotes",
+      "category": "Free online dictation site",
+      "free_limit": "Browser Web Speech API session",
+      "account_required": "No (“even no registration needed”)",
+      "audio_destination": "Delegated (Your browser’s speech service)",
+      "export_formats": "Copy / Doc",
+      "platforms": "Chrome, Edge",
+      "url": "https://speechnotes.co/"
+    },
+    {
+      "tool": "Dictation.io",
+      "category": "Free online dictation site",
+      "free_limit": "Browser Web Speech API session",
+      "account_required": "Not stated",
+      "audio_destination": "Delegated (Google)",
+      "export_formats": "Copy / Doc",
+      "platforms": "Google Chrome, with an internet connection",
+      "url": "https://dictation.io/"
+    },
+    {
+      "tool": "SpeechTexter",
+      "category": "Free online dictation site",
+      "free_limit": "Browser Web Speech API session",
+      "account_required": "Not stated",
+      "audio_destination": "Delegated (Google)",
+      "export_formats": "Copy / Doc",
+      "platforms": "Not stated",
+      "url": "https://www.speechtexter.com/"
+    }
+  ]
+}
