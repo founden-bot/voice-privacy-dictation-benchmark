@@ -1,0 +1,17 @@
+tool,category,free_limit,account_required,audio_destination,export_formats,platforms,url
+Yap Free Audio-to-Text & Online Dictation,Browser (On-Device Whisper),"Unlimited files, no account required",No,On-device (stays in your browser),"TXT, copy text","Web (Chrome, Edge, Safari, Firefox) + Desktop/Mobile apps",https://yapapp.cc/free-transcription-tools
+Riverside,free transcription tool,No cap on files,No,Cloud upload,"TXT, SRT",Web,https://riverside.com/transcription
+Buzz,open-source app,"No cap (open source, MIT license)",No,On-device,"TXT, SRT, VTT","Windows, Mac, Linux",https://github.com/chidiwilliams/buzz
+MacWhisper,free version,Free version with no stated cap,Not stated,On-device,Not stated,Mac,https://macwhisper.com/
+TurboScribe,Free plan,"3 files a day, up to 30 minutes each",Not stated,Cloud upload,Not stated,Web,https://turboscribe.ai/pricing
+Otter.ai,Basic (free) plan,"3 file imports for life, 30 minutes per conversation",Yes,Cloud upload,"MP3, TXT","Web, iPhone, Android",https://otter.ai/pricing
+Notta,Free plan,"120 minutes a month, 3 minutes per conversation",Yes,Cloud upload,Not stated,"Web, iPhone, Android",https://www.notta.ai/en/pricing
+Descript,Free plan,60 minutes of media a month,Yes,Not stated,Not stated,"Mac, Windows, Web",https://www.descript.com/pricing
+ScreenApp,Free plan,"2 transcriptions, up to 45 minutes each",Not stated,Cloud upload,Not stated,Web,https://screenapp.io/
+HappyScribe,Free plan,"10 minutes, files up to 45 minutes",Yes,Cloud upload,Not stated,Web,https://www.happyscribe.com/pricing
+Restream,free transcription,1 file,Not stated,Cloud upload,TXT,Web,https://support.restream.io/en/articles/9305948-transcribe-your-audio-and-video-files
+VEED,audio to text,"Short clips; the text is shown, not downloaded",Not stated,Cloud upload,None on the free plan,Web,https://www.veed.io/tools/audio-to-text
+Google Docs voice typing,Free online dictation site,Browser Web Speech API session,A Google account (it types into a Google Doc),Delegated (Your browser’s speech service),Copy / Doc,"Chrome, Edge, Safari",https://support.google.com/docs/answer/4492226
+Speechnotes,Free online dictation site,Browser Web Speech API session,No (“even no registration needed”),Delegated (Your browser’s speech service),Copy / Doc,"Chrome, Edge",https://speechnotes.co/
+Dictation.io,Free online dictation site,Browser Web Speech API session,Not stated,Delegated (Google),Copy / Doc,"Google Chrome, with an internet connection",https://dictation.io/
+SpeechTexter,Free online dictation site,Browser Web Speech API session,Not stated,Delegated (Google),Copy / Doc,Not stated,https://www.speechtexter.com/
