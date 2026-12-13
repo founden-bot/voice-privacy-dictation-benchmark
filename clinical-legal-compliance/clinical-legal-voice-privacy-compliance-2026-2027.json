@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "2026-2027 Voice Privacy and Compliance Benchmark for Law Firms, Therapists, and Investigative Desks",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/security",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "risk_dimension": "Raw Audio Transmission",
+      "cloud_ai_dictation": "Audio streamed to remote vendor/subprocessor servers",
+      "on_device_yap": "Zero audio leaves the laptop or phone",
+      "regulatory_impact": "Eliminates third-party PHI/privilege transfer (HIPAA, GDPR Art. 5/32, Bar Ethics)"
+    },
+    {
+      "risk_dimension": "Vendor Data Retention",
+      "cloud_ai_dictation": "Defaults range from transient to 30 days (Juno) or 18 months (Gemini Apps)",
+      "on_device_yap": "Zero server retention; transcripts stay in local user storage",
+      "regulatory_impact": "No vendor subpoena exposure or third-party retention audit burden"
+    },
+    {
+      "risk_dimension": "Subprocessor & BAA Chain",
+      "cloud_ai_dictation": "Requires vendor BAA/DPA + downstream LLM/ASR subprocessor review",
+      "on_device_yap": "No speech subprocessor; audio never enters cloud infrastructure",
+      "regulatory_impact": "Simplifies IT security questionnaires and procurement sign-off"
+    },
+    {
+      "risk_dimension": "Cloud Service Outages",
+      "cloud_ai_dictation": "0 to 14 status-page incidents per 90 days across tracked STT APIs (Gladia 14, Rev 0)",
+      "on_device_yap": "Works offline in courtrooms, clinics, flights, and air-gapped offices",
+      "regulatory_impact": "Zero downtime during client consultations, depositions, or deadlines"
+    },
+    {
+      "risk_dimension": "AI Rewriting / Hallucination",
+      "cloud_ai_dictation": "Cloud LLM post-processors can silently alter numbers, dosages, or citations",
+      "on_device_yap": "Verbatim speech recognition + deterministic local Words list (no LLM rewriting)",
+      "regulatory_impact": "Preserves exact clinical dosages, legal citations, and source quotes"
+    },
+    {
+      "risk_dimension": "Hardware Microphone Support",
+      "cloud_ai_dictation": "Rarely supports enterprise dictation handsets",
+      "on_device_yap": "Native Philips SpeechMike & SpeechOne USB buttons (Record, Stop, EOL)",
+      "regulatory_impact": "Drop-in replacement for legacy Dragon + SpeechMike legal/clinical desks"
+    }
+  ]
+}
