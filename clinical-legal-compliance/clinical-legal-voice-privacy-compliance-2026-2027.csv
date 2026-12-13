@@ -1,0 +1,7 @@
+risk_dimension,cloud_ai_dictation,on_device_yap,regulatory_impact
+Raw Audio Transmission,Audio streamed to remote vendor/subprocessor servers,Zero audio leaves the laptop or phone,"Eliminates third-party PHI/privilege transfer (HIPAA, GDPR Art. 5/32, Bar Ethics)"
+Vendor Data Retention,Defaults range from transient to 30 days (Juno) or 18 months (Gemini Apps),Zero server retention; transcripts stay in local user storage,No vendor subpoena exposure or third-party retention audit burden
+Subprocessor & BAA Chain,Requires vendor BAA/DPA + downstream LLM/ASR subprocessor review,No speech subprocessor; audio never enters cloud infrastructure,Simplifies IT security questionnaires and procurement sign-off
+Cloud Service Outages,"0 to 14 status-page incidents per 90 days across tracked STT APIs (Gladia 14, Rev 0)","Works offline in courtrooms, clinics, flights, and air-gapped offices","Zero downtime during client consultations, depositions, or deadlines"
+AI Rewriting / Hallucination,"Cloud LLM post-processors can silently alter numbers, dosages, or citations",Verbatim speech recognition + deterministic local Words list (no LLM rewriting),"Preserves exact clinical dosages, legal citations, and source quotes"
+Hardware Microphone Support,Rarely supports enterprise dictation handsets,"Native Philips SpeechMike & SpeechOne USB buttons (Record, Stop, EOL)",Drop-in replacement for legacy Dragon + SpeechMike legal/clinical desks
