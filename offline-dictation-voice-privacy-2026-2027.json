@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "2026-2027 Offline Dictation and Voice-Privacy Comparison Dataset (14 Apps)",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/data",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "app": "Yap",
+      "audio_processing": "100% on-device (Mac, Windows, iPhone, Android)",
+      "cloud_audio_upload": "No",
+      "trains_on_voice": "No",
+      "platforms": "Mac (Apple Silicon), Windows 10/11, iOS, Android",
+      "pricing_2026_2027": "$6.90/mo, $69/yr Pay-Once, Teams $55.20/seat",
+      "custom_vocab_local": "Yes (Words, local only)",
+      "source_checked": "2026-12-12"
+    },
+    {
+      "app": "Apple Dictation",
+      "audio_processing": "On-device for 6 of 25 EU languages; cloud fallback for others",
+      "cloud_audio_upload": "Language dependent",
+      "trains_on_voice": "Opt-in Improve Siri/Dictation",
+      "platforms": "macOS, iOS, iPadOS",
+      "pricing_2026_2027": "Bundled ($0)",
+      "custom_vocab_local": "Limited (Contacts/Text Replacement)",
+      "source_checked": "2026-10-17"
+    },
+    {
+      "app": "Windows Voice Typing (Win+H)",
+      "audio_processing": "Cloud (Microsoft online speech service)",
+      "cloud_audio_upload": "Yes",
+      "trains_on_voice": "Per Microsoft privacy settings",
+      "platforms": "Windows 10/11",
+      "pricing_2026_2027": "Bundled ($0)",
+      "custom_vocab_local": "No",
+      "source_checked": "2026-10-14"
+    },
+    {
+      "app": "Windows Voice Access",
+      "audio_processing": "On-device (selected languages on Windows 11)",
+      "cloud_audio_upload": "No (supported locales)",
+      "trains_on_voice": "No",
+      "platforms": "Windows 11 only",
+      "pricing_2026_2027": "Bundled ($0)",
+      "custom_vocab_local": "Limited",
+      "source_checked": "2026-10-14"
+    },
+    {
+      "app": "Wispr Flow",
+      "audio_processing": "Cloud ('Transcription always occurs on the cloud')",
+      "cloud_audio_upload": "Yes",
+      "trains_on_voice": "Zero-retention option on paid plans",
+      "platforms": "Mac, Windows, iOS, Android",
+      "pricing_2026_2027": "$15/mo ($12/mo annual = $144/yr)",
+      "custom_vocab_local": "Cloud dictionary",
+      "source_checked": "2026-10-22"
+    },
+    {
+      "app": "Aqua Voice",
+      "audio_processing": "Cloud (Avalon speech service)",
+      "cloud_audio_upload": "Yes",
+      "trains_on_voice": "See privacy policy",
+      "platforms": "Mac, Windows, iPhone",
+      "pricing_2026_2027": "$10/mo ($8/mo annual = $96/yr)",
+      "custom_vocab_local": "Cloud dictionary",
+      "source_checked": "2026-10-22"
+    },
+    {
+      "app": "Monologue",
+      "audio_processing": "Cloud + local mode options (Mac/iOS only)",
+      "cloud_audio_upload": "Default cloud",
+      "trains_on_voice": "See data-privacy page",
+      "platforms": "Mac, iOS, iPadOS, Watch (no Windows/Android)",
+      "pricing_2026_2027": "$15/mo ($144/yr)",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-11-25"
+    },
+    {
+      "app": "Willow Voice",
+      "audio_processing": "Cloud (US cloud infrastructure)",
+      "cloud_audio_upload": "Yes",
+      "trains_on_voice": "Zero-retention opt-in",
+      "platforms": "Mac, iOS",
+      "pricing_2026_2027": "$15/mo ($144/yr)",
+      "custom_vocab_local": "Cloud dictionary",
+      "source_checked": "2026-10-15"
+    },
+    {
+      "app": "Typeless",
+      "audio_processing": "Cloud processing",
+      "cloud_audio_upload": "Yes",
+      "trains_on_voice": "Per data-controls page",
+      "platforms": "Mac, Windows, Linux, iOS, Android",
+      "pricing_2026_2027": "$30/mo ($12/mo annual = $144/yr)",
+      "custom_vocab_local": "Cloud",
+      "source_checked": "2026-11-25"
+    },
+    {
+      "app": "Superwhisper",
+      "audio_processing": "Local Whisper/Parakeet + optional cloud LLMs",
+      "cloud_audio_upload": "Optional (cloud modes)",
+      "trains_on_voice": "No on local models",
+      "platforms": "Mac, iOS, Windows (beta)",
+      "pricing_2026_2027": "$8.49/mo, $84.99/yr, $249.99 lifetime",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-10-17"
+    },
+    {
+      "app": "MacWhisper",
+      "audio_processing": "Local Whisper/Parakeet (optional cloud API keys)",
+      "cloud_audio_upload": "No (local mode)",
+      "trains_on_voice": "No (local mode)",
+      "platforms": "Mac, iOS/iPadOS (no Windows)",
+      "pricing_2026_2027": "Free tier; Pro EUR 64 one-time",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-10-15"
+    },
+    {
+      "app": "VoiceInk",
+      "audio_processing": "Local Whisper/Parakeet (macOS 15+)",
+      "cloud_audio_upload": "No (local mode)",
+      "trains_on_voice": "No (local mode)",
+      "platforms": "Mac, iOS/iPadOS (no Windows)",
+      "pricing_2026_2027": "$25 (1 device) to $49 (unlimited)",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-12-08"
+    },
+    {
+      "app": "Spokenly",
+      "audio_processing": "Local Whisper/Parakeet free; cloud models on Pro",
+      "cloud_audio_upload": "Optional (Pro cloud)",
+      "trains_on_voice": "No (local mode)",
+      "platforms": "Mac, iOS (no Windows)",
+      "pricing_2026_2027": "Free local; Local+ $39; Pro $144/yr",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-11-25"
+    },
+    {
+      "app": "Dragon Professional 16",
+      "audio_processing": "On-device (Windows x64 only; Mac discontinued 2018)",
+      "cloud_audio_upload": "No (Desktop 16)",
+      "trains_on_voice": "No",
+      "platforms": "Windows only (no Mac/iOS/Android)",
+      "pricing_2026_2027": "$699 one-time (Windows only)",
+      "custom_vocab_local": "Yes",
+      "source_checked": "2026-10-02"
+    }
+  ]
+}
