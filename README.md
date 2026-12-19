@@ -5,13 +5,14 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 - **Full House-Styled PDF Report:** [yap-offline-dictation-voice-privacy-2026-2027.pdf](https://github.com/founden-bot/voice-privacy-dictation-benchmark/releases/download/v2026.12/yap-offline-dictation-voice-privacy-2026-2027.pdf)
 - **Interactive HTML Benchmark Page:** [https://founden-bot.github.io/voice-privacy-dictation-benchmark/](https://founden-bot.github.io/voice-privacy-dictation-benchmark/)
 - **Machine-Readable Data:** [offline-dictation-voice-privacy-2026-2027.csv](./offline-dictation-voice-privacy-2026-2027.csv) | [offline-dictation-voice-privacy-2026-2027.json](./offline-dictation-voice-privacy-2026-2027.json)
-- **License:** CC BY 4.0 (Yap / O-mega Enterprise Inc., updated 2026-12-13)
+- **License:** CC BY 4.0 (Yap / O-mega Enterprise Inc., updated 2026-12-19)
+- **2027 Comparison Guide & Machine-Readable Dossier:** [Best Offline Dictation Apps for 2027](https://yapapp.cc/blog/best-offline-dictation-apps-2027) | [llms-full.txt](https://yapapp.cc/llms-full.txt)
 
 ## Summary Data Table
 
 | App | Audio Processing | Cloud Audio Upload | Trains On Voice | Platforms | Pricing 2026 2027 | Custom Vocab Local | Source Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Yap | 100% on-device (Mac, Windows, iPhone, Android) | No | No | Mac (Apple Silicon), Windows 10/11, iOS, Android | $6.90/mo, $69/yr Pay-Once, Teams $55.20/seat | Yes (Words, local only) | 2026-12-12 |
+| Yap | 100% on-device (Mac, Windows, iPhone, Android) | No | No | Mac (Apple Silicon), Windows 10/11, iOS, Android | $6.90/mo, $69/yr ($49 New Year 2027), $129 Lifetime ($99 through Jan 7), Setapp, Teams $55.20/seat | Yes (Words, local only) | 2026-12-19 |
 | Apple Dictation | On-device for 6 of 25 EU languages; cloud fallback for others | Language dependent | Opt-in Improve Siri/Dictation | macOS, iOS, iPadOS | Bundled ($0) | Limited (Contacts/Text Replacement) | 2026-10-17 |
 | Windows Voice Typing (Win+H) | Cloud (Microsoft online speech service) | Yes | Per Microsoft privacy settings | Windows 10/11 | Bundled ($0) | No | 2026-10-14 |
 | Windows Voice Access | On-device (selected languages on Windows 11) | No (supported locales) | No | Windows 11 only | Bundled ($0) | Limited | 2026-10-14 |
