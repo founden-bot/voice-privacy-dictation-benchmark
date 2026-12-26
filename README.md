@@ -34,6 +34,7 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 
 ## Direct Links & Free On-Device Tools
 
+- **[Sovereign European Privacy Stack (Nextcloud AGPL-3.0 + LibreOffice Writer MIT .oxt)](https://yapapp.cc/nextcloud?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-dictation-benchmark&utm_content=nextcloud):** browser-local Whisper inside self-hosted Nextcloud Files ([Deutsch](https://yapapp.cc/de/nextcloud)) and zero-cloud offline dictation for [LibreOffice Writer](https://yapapp.cc/libreoffice?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-dictation-benchmark&utm_content=libreoffice) ([Deutsch](https://yapapp.cc/de/libreoffice)).
 - **Free Transcription Tools Compared & Local Browser Audio-to-Text:** https://yapapp.cc/free-transcription-tools
 - **Free Private Online Dictation (zero server upload):** https://yapapp.cc/online-dictation
 - **Yap Pro $69/year Pay-Once (no subscription, Mac + Windows + iPhone + Android):** https://yapapp.cc/pricing#prepaid
