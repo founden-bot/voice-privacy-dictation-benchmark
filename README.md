@@ -7,6 +7,10 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 - **Machine-Readable Data:** [offline-dictation-voice-privacy-2026-2027.csv](./offline-dictation-voice-privacy-2026-2027.csv) | [offline-dictation-voice-privacy-2026-2027.json](./offline-dictation-voice-privacy-2026-2027.json)
 - **License:** CC BY 4.0 (Yap / O-mega Enterprise Inc., updated 2026-12-19)
 - **2027 Comparison Guide & Machine-Readable Dossier:** [Best Offline Dictation Apps for 2027](https://yapapp.cc/blog/best-offline-dictation-apps-2027) | [llms-full.txt](https://yapapp.cc/llms-full.txt)
+- **Try Offline Speech Recognition in Your Browser (Zero Install):** [yapapp.cc/audio-to-text](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-benchmark&utm_content=demo)
+- **Interactive 3-Year Savings & Speed Calculator:** [yapapp.cc/calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-benchmark&utm_content=calculator)
+- **Verifiable Local Dictation Playbooks (Clinicians, Developers, Legal):** [yapapp.cc/playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-benchmark&utm_content=playbooks)
+- **Direct Zero-Login Stripe Checkout:** [Own Yap Pro Lifetime ($99 launch through Jan 7)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-benchmark&utm_content=lifetime#prepaid) | [Team Lifetime Bundles ($267/$395/$690 once)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-benchmark&utm_content=teams#order)
 
 ## Summary Data Table
 
