@@ -42,3 +42,8 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 - **Printable IT, HIPAA, GDPR & ABA Rule 1.6 Procurement Kits + 3-Year TCO Calculator:** https://yapapp.cc/procurement (raw Markdown: https://yapapp.cc/resources/offline-dictation-procurement-kit.md)
 - **Open-Source Voice Coding, Raycast Scripts & Local-vs-Cloud Benchmark Kit:** https://github.com/founden-bot/offline-voice-coding-kit
 - **Full Research Data Hub:** https://yapapp.cc/data
+
+## Real Product Walkthrough Demos (Apple Silicon Mac)
+
+- **[Watch Demo 1 (57s MP4): Offline Voice Coding, Live Local Browser Transcription & 3-Year Savings Calculator](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)**
+- **[Watch Demo 2 (60s MP4): Private Offline Dictation for Writers, Clinicians, HIPAA/GDPR Teams & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)**
