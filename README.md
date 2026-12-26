@@ -34,4 +34,7 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 - **Free Private Online Dictation (zero server upload):** https://yapapp.cc/online-dictation
 - **Yap Pro $69/year Pay-Once (no subscription, Mac + Windows + iPhone + Android):** https://yapapp.cc/pricing#prepaid
 - **Yap Multi-Seat Offline Team Packs ($55.20/seat for 3 to 24 seats; $48.30/seat for 25+; self-serve Stripe invoice):** https://yapapp.cc/teams#order
+- **Multi-Seat Team Lifetime Bundles (pay once, zero renewals):** 3 seats ($267), 5 seats ($395), or 10 seats ($690) once on Stripe with instant VAT/EIN invoice at https://yapapp.cc/teams/lifetime#order
+- **Printable IT, HIPAA, GDPR & ABA Rule 1.6 Procurement Kits + 3-Year TCO Calculator:** https://yapapp.cc/procurement (raw Markdown: https://yapapp.cc/resources/offline-dictation-procurement-kit.md)
+- **Open-Source Voice Coding, Raycast Scripts & Local-vs-Cloud Benchmark Kit:** https://github.com/founden-bot/offline-voice-coding-kit
 - **Full Research Data Hub:** https://yapapp.cc/data
