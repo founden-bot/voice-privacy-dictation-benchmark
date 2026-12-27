@@ -16,28 +16,28 @@ Source-verified comparison of 14 Mac and Windows dictation apps covering audio r
 
 | App | Audio Processing | Cloud Audio Upload | Trains On Voice | Platforms | Pricing 2026 2027 | Custom Vocab Local | Source Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Yap | 100% on-device (Mac, Windows, iPhone, Android) | No | No | Mac (Apple Silicon), Windows 10/11, iOS, Android | $6.90/mo, $69/yr ($49 New Year 2027), $129 Lifetime ($99 through Jan 7), Setapp, Teams $55.20/seat | Yes (Words, local only) | 2026-12-19 |
+| Yap | 100% on-device (Mac, Windows, iPhone, Android) | No | No | Mac (Apple Silicon), Windows 10/11, iOS, Android | $6.90/mo, $69/yr, or $129 once ($99 until January 7, 2027); teams $55.20/seat a year | Yes (Words, local only) | 2026-12-27 |
 | Apple Dictation | On-device for 6 of 25 EU languages; cloud fallback for others | Language dependent | Opt-in Improve Siri/Dictation | macOS, iOS, iPadOS | Bundled ($0) | Limited (Contacts/Text Replacement) | 2026-10-17 |
 | Windows Voice Typing (Win+H) | Cloud (Microsoft online speech service) | Yes | Per Microsoft privacy settings | Windows 10/11 | Bundled ($0) | No | 2026-10-14 |
 | Windows Voice Access | On-device (selected languages on Windows 11) | No (supported locales) | No | Windows 11 only | Bundled ($0) | Limited | 2026-10-14 |
 | Wispr Flow | Cloud ('Transcription always occurs on the cloud') | Yes | Zero-retention option on paid plans | Mac, Windows, iOS, Android | $15/mo ($12/mo annual = $144/yr) | Cloud dictionary | 2026-10-22 |
-| Aqua Voice | Cloud (Avalon speech service) | Yes | See privacy policy | Mac, Windows, iPhone | $10/mo ($8/mo annual = $96/yr) | Cloud dictionary | 2026-10-22 |
+| Aqua Voice | Cloud (Avalon speech service) | Yes | See privacy policy | Mac, Windows, iPhone, Android | $12/mo ($10/mo annual = $120/yr) | Cloud dictionary | 2026-12-27 |
 | Monologue | Cloud + local mode options (Mac/iOS only) | Default cloud | See data-privacy page | Mac, iOS, iPadOS, Watch (no Windows/Android) | $15/mo ($144/yr) | Yes | 2026-11-25 |
-| Willow Voice | Cloud (US cloud infrastructure) | Yes | Zero-retention opt-in | Mac, iOS | $15/mo ($144/yr) | Cloud dictionary | 2026-10-15 |
+| Willow Voice | Cloud (US cloud infrastructure), with an offline mode | Yes by default | Zero-retention opt-in | Mac, Windows, iOS, Android | $15/mo ($144/yr) | Cloud dictionary | 2026-12-27 |
 | Typeless | Cloud processing | Yes | Per data-controls page | Mac, Windows, Linux, iOS, Android | $30/mo ($12/mo annual = $144/yr) | Cloud | 2026-11-25 |
-| Superwhisper | Local Whisper/Parakeet + optional cloud LLMs | Optional (cloud modes) | No on local models | Mac, iOS, Windows (beta) | $8.49/mo, $84.99/yr, $249.99 lifetime | Yes | 2026-10-17 |
+| Superwhisper | Local Whisper/Parakeet + optional cloud LLMs | Optional (cloud modes) | No on local models | Mac, Windows, iOS, Android | $8.49/mo, $84.99/yr, $249.99 lifetime | Yes | 2026-12-27 |
 | MacWhisper | Local Whisper/Parakeet (optional cloud API keys) | No (local mode) | No (local mode) | Mac, iOS/iPadOS (no Windows) | Free tier; Pro EUR 64 one-time | Yes | 2026-10-15 |
-| VoiceInk | Local Whisper/Parakeet (macOS 15+) | No (local mode) | No (local mode) | Mac, iOS/iPadOS (no Windows) | $25 (1 device) to $49 (unlimited) | Yes | 2026-12-08 |
-| Spokenly | Local Whisper/Parakeet free; cloud models on Pro | Optional (Pro cloud) | No (local mode) | Mac, iOS (no Windows) | Free local; Local+ $39; Pro $144/yr | Yes | 2026-11-25 |
+| VoiceInk | Local Whisper/Parakeet (macOS 15+) | No (local mode) | No (local mode) | Mac, iOS/iPadOS (no Windows) | $25 (1 Mac), $39 (2) or $49 (3), once | Yes | 2026-12-08 |
+| Spokenly | Local Whisper/Parakeet free; cloud models on Pro | Optional (Pro cloud) | No (local mode) | Mac, Windows, Linux, iOS, Android | Free local; Local+ $39; Pro $144/yr | Yes | 2026-11-30 |
 | Dragon Professional 16 | On-device (Windows x64 only; Mac discontinued 2018) | No (Desktop 16) | No | Windows only (no Mac/iOS/Android) | $699 one-time (Windows only) | Yes | 2026-10-02 |
 
 
 ## Direct Links & Free On-Device Tools
 
 - **[Sovereign European Privacy Stack (Nextcloud AGPL-3.0 + LibreOffice Writer MIT .oxt)](https://yapapp.cc/nextcloud?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-dictation-benchmark&utm_content=nextcloud):** browser-local Whisper inside self-hosted Nextcloud Files ([Deutsch](https://yapapp.cc/de/nextcloud)) and zero-cloud offline dictation for [LibreOffice Writer](https://yapapp.cc/libreoffice?utm_source=github&utm_medium=readme&utm_campaign=voice-privacy-dictation-benchmark&utm_content=libreoffice) ([Deutsch](https://yapapp.cc/de/libreoffice)).
-- **Free Transcription Tools Compared & Local Browser Audio-to-Text:** https://yapapp.cc/free-transcription-tools
+- **Free audio-to-text in your browser:** https://yapapp.cc/audio-to-text
 - **Free Private Online Dictation (zero server upload):** https://yapapp.cc/online-dictation
-- **Yap Pro $69/year Pay-Once (no subscription, Mac + Windows + iPhone + Android):** https://yapapp.cc/pricing#prepaid
+- **Yap Pro Lifetime, paid once: $129, or $99 until January 7, 2027 (Mac, Windows, iPhone, Android; $69 for one year without renewal):** https://yapapp.cc/pricing#prepaid
 - **Yap Multi-Seat Offline Team Packs ($55.20/seat for 3 to 24 seats; $48.30/seat for 25+; self-serve Stripe invoice):** https://yapapp.cc/teams#order
 - **Multi-Seat Team Lifetime Bundles (pay once, zero renewals):** 3 seats ($267), 5 seats ($395), or 10 seats ($690) once on Stripe with instant VAT/EIN invoice at https://yapapp.cc/teams/lifetime#order
 - **Printable IT, HIPAA, GDPR & ABA Rule 1.6 Procurement Kits + 3-Year TCO Calculator:** https://yapapp.cc/procurement (raw Markdown: https://yapapp.cc/resources/offline-dictation-procurement-kit.md)
