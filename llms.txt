@@ -1,0 +1,13 @@
+# Voice Privacy Dictation Benchmark (14 Mac & Windows Apps)
+
+> Source-verified comparison of 14 Mac and Windows dictation apps covering audio routing (cloud vs 100% on-device), App Store privacy labels, screen context capture, custom vocabulary, and 3-year costs. Maintained by Yap (https://yapapp.cc).
+
+## Key Links
+- Confidential & offline dictation overview: https://yapapp.cc/confidential-dictation
+- Offline Dictation Privacy Guide (Read the Docs): https://offline-dictation-privacy-guide.readthedocs.io/en/latest/
+- 2027 Mac Switcher & 3-Year Cost Hub: https://founden-bot.github.io/dictation-switcher/
+- 25-Language Mac On-Device ASR Benchmark: https://founden-bot.github.io/on-device-asr-benchmark/
+- Vertical workflows: https://yapapp.cc/lawyers , https://yapapp.cc/doctors , https://yapapp.cc/therapists , https://yapapp.cc/writers , https://yapapp.cc/journalists , https://yapapp.cc/rsi , https://yapapp.cc/dyslexia , https://yapapp.cc/adhd , https://yapapp.cc/workplace-accommodation
+- Free offline browser audio-to-text (zero upload): https://yapapp.cc/audio-to-text
+- Download Yap for Mac & Windows: https://yapapp.cc/download
+- Pricing & Team Lifetime Bundles: https://yapapp.cc/pricing , https://yapapp.cc/teams/lifetime
