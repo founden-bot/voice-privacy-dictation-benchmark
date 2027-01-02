@@ -1,5 +1,7 @@
 # Who Hears Your Voice: 2026-2027 Offline Dictation & Voice-Privacy Benchmark
 
+> **Related 2027 Privacy & Switcher Hubs:** [Offline Privacy & Vertical Playbook (Read the Docs)](https://offline-dictation-privacy-guide.readthedocs.io/en/latest/) · [2027 Mac Dictation Switcher & 3-Year Cost Guide](https://founden-bot.github.io/dictation-switcher/) · [Internet Archive Vertical Playbook (Legal, Clinical, Accessibility, Writers)](https://archive.org/details/yapapp-privacy-accessibility-writer-dictation-2027)
+
 Source-verified comparison of 14 Mac and Windows dictation apps covering audio routing, cloud upload policies, App Store privacy labels, custom vocabulary, and pricing.
 
 - **Full House-Styled PDF Report:** [yap-offline-dictation-voice-privacy-2026-2027.pdf](https://github.com/founden-bot/voice-privacy-dictation-benchmark/releases/download/v2026.12/yap-offline-dictation-voice-privacy-2026-2027.pdf)
